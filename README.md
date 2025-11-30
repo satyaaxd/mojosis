@@ -1,0 +1,2 @@
+# mojosis
+ai second brain
